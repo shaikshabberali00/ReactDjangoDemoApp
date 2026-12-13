@@ -1,3 +1,11 @@
 1)git init
 2)git config --global user.name "Your GitHub Username"
 3)git config --global user.email "your-email@example.com"
+4)git add .
+5)git commit -m "Initial commit"
+6)Copy Repo > https://github.com/shaikshabberali00/ReactDjangoDemoApp.git
+7)git remote add origin https://github.com/shaikshabberali00/ReactDjangoDemoApp.git
+8)git branch -M main
+9)git push -u origin main
+
+// remove the files that you pushed to git 
