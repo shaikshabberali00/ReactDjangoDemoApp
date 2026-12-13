@@ -1,0 +1,13 @@
+{
+  "openapi": "3.0.3",
+  "info": {"title": "Django React Demo API", "version": "1.0.0"},
+  "servers": [{"url": "http://127.0.0.1:8000"}],
+  "paths": {
+    "/api/health": {"get": {"summary": "Health check"}},
+    "/api/products": {"get": {"summary": "List and search products (search, page, limit)"}, "post": {"summary": "Create a product {name, price}"}},
+    "/api/products/{id}": {"get": {"summary": "Get one product"}, "put": {"summary": "Replace a product"}, "delete": {"summary": "Delete a product"}},
+    "/api/slow": {"get": {"summary": "Slow endpoint (?ms=300)"}},
+    "/api/protected": {"get": {"summary": "Needs the x-api-key header", "security": [{"ApiKeyAuth": []}]}}
+  },
+  "components": {"securitySchemes": {"ApiKeyAuth": {"type": "apiKey", "in": "header", "name": "x-api-key"}}}
+}

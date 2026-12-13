@@ -1,1 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+node_modules/
+frontend/dist/
 git_push.txt
