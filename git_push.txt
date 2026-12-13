@@ -1,0 +1,3 @@
+1)git init
+2)git config --global user.name "Your GitHub Username"
+3)git config --global user.email "your-email@example.com"
